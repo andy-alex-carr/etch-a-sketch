@@ -29,6 +29,21 @@
                     gridContainer.appendChild(square);
                 }
             }
+
+            function changeGridSize() {
+                const newGridSize = prompt('Type the new amount of squares per side (lower than 100 and higher than 5)', 5);
+
+                if (newGridSize > 100) {
+                    newGridSize = 100;
+                } else if (newGridSize < 5) {
+                    newGridSize = 5;
+                }
+
+                const oldGrid = document.querySelectorAll('.grid-square');
+                oldGrid.forEach(square => gridContainer.removeChild(square));
+
+                createNewGrid(newGridSize);
+            }
         </script>
     </body>
 </html>

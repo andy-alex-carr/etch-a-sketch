@@ -19,6 +19,16 @@
         </div>
         <script>
             const gridContainer = document.querySelector(".grid-container");
+
+            function createNewGrid(size) {
+                const totalSquares = size ** 2;
+                for (let i = 0; i < totalSquares; i++) {
+                    let square = document.createElement('div');
+                    square.style.opacity = '0';
+                    square.classList = "grid-square";
+                    gridContainer.appendChild(square);
+                }
+            }
         </script>
     </body>
 </html>

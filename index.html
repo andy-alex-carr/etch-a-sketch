@@ -29,6 +29,7 @@
                     square.style.opacity = '0';
                     square.style.flexBasis = `${100 / size}%`;
                     square.classList = "grid-square";
+                    square.addEventListener('mouseenter', (e) => changeSquareColor(e.target));
                     gridContainer.appendChild(square);
                 }
             }

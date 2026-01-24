@@ -27,6 +27,7 @@
                 for (let i = 0; i < totalSquares; i++) {
                     let square = document.createElement('div');
                     square.style.opacity = '0';
+                    square.style.flexBasis = `${100 / size}%`;
                     square.classList = "grid-square";
                     gridContainer.appendChild(square);
                 }

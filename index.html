@@ -51,6 +51,11 @@
             function generateRandomColorValue() {
                 return `#${Math.floor(Math.random() * 16777215).toString(16).padStart(6, '0')}`;
             }
+
+            function changeSquareColor(square) {
+                square.style.backgroundColor = generateRandomColorValue();
+                if (square.style.opacity < 1) square.style.opacity = parseFloat(square.style.opacity) + 0.1;
+            }
         </script>
     </body>
 </html>
